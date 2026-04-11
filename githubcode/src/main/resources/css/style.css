@@ -1,0 +1,235 @@
+/* Gym Management System - Dark Mode Stylesheet */
+
+/* Root styles */
+.root {
+    -fx-base: #1a1b26;
+    -fx-control-inner-background: #242530;
+    -fx-dark-text-color: #e0e0e0;
+    -fx-mid-text-color: #b0b0b0;
+    -fx-light-text-color: #808080;
+}
+
+/* Text styling */
+.label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 12;
+}
+
+.title-label {
+    -fx-font-size: 24;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7aa2f7;
+}
+
+.heading-label {
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7aa2f7;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #7aa2f7;
+    -fx-text-fill: white;
+    -fx-font-size: 12;
+    -fx-padding: 8 16;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #6b8fde;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.button:pressed {
+    -fx-background-color: #5a7dc4;
+}
+
+.button-danger {
+    -fx-background-color: #f87171;
+}
+
+.button-danger:hover {
+    -fx-background-color: #dc2626;
+}
+
+.button-success {
+    -fx-background-color: #10b981;
+}
+
+.button-success:hover {
+    -fx-background-color: #059669;
+}
+
+/* Text Fields and ComboBox */
+.text-field, .password-field, .text-area, .combo-box {
+    -fx-control-inner-background: #3a3f4d;
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #555;
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-font-size: 12;
+    -fx-padding: 8;
+}
+
+.text-field:focused, .password-field:focused, .combo-box:focused {
+    -fx-border-color: #7aa2f7;
+    -fx-border-width: 2;
+}
+
+/* DatePicker */
+.date-picker {
+    -fx-control-inner-background: #3a3f4d;
+    -fx-text-fill: #e0e0e0;
+}
+
+.date-picker .text-field {
+    -fx-control-inner-background: #3a3f4d;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Table View */
+.table-view {
+    -fx-base: #1a1b26;
+    -fx-control-inner-background: #242530;
+    -fx-text-fill: #e0e0e0;
+}
+
+.table-view .column-header {
+    -fx-background-color: #0f3460;
+    -fx-text-fill: #7aa2f7;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #3a3f4d;
+    -fx-padding: 6;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #242530;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #7aa2f7;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #3a3f4d;
+}
+
+/* ScrollBar */
+.scroll-bar {
+    -fx-base: #3a3f4d;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #7aa2f7;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #8ab3ff;
+}
+
+/* Menu and Sidebar */
+.vbox {
+    -fx-background-color: #0f3460;
+    -fx-padding: 10;
+    -fx-spacing: 10;
+}
+
+.menu-button {
+    -fx-background-color: #1a1f35;
+    -fx-text-fill: #7aa2f7;
+    -fx-border-color: #7aa2f7;
+    -fx-border-width: 1;
+    -fx-padding: 12;
+    -fx-font-size: 14;
+    -fx-cursor: hand;
+    -fx-border-radius: 4;
+}
+
+.menu-button:hover {
+    -fx-background-color: #7aa2f7;
+    -fx-text-fill: white;
+}
+
+/* KPI Card Styles */
+.kpi-card {
+    -fx-border-color: #7aa2f7;
+    -fx-border-width: 2;
+    -fx-background-color: #242530;
+    -fx-border-radius: 8;
+    -fx-padding: 20;
+}
+
+.kpi-value {
+    -fx-font-size: 32;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7aa2f7;
+}
+
+.kpi-label {
+    -fx-font-size: 14;
+    -fx-text-fill: #b0b0b0;
+}
+
+/* Status Colors */
+.status-active {
+    -fx-text-fill: #10b981;
+    -fx-font-weight: bold;
+}
+
+.status-inactive {
+    -fx-text-fill: #f87171;
+    -fx-font-weight: bold;
+}
+
+.status-maintenance {
+    -fx-text-fill: #f59e0b;
+    -fx-font-weight: bold;
+}
+
+/* Alert and Dialogs */
+.alert {
+    -fx-background-color: #242530;
+}
+
+.alert .content {
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Separator */
+.separator {
+    -fx-border-color: #3a3f4d;
+}
+
+/* Tooltip */
+.tooltip {
+    -fx-background-color: #3a3f4d;
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #7aa2f7;
+}
+
+/* Menu Bar */
+.menu-bar {
+    -fx-background-color: #0f3460;
+    -fx-border-color: #3a3f4d;
+}
+
+.menu {
+    -fx-text-fill: #7aa2f7;
+}
+
+.menu-item:focused {
+    -fx-background-color: #7aa2f7;
+}
+
+.menu-item {
+    -fx-text-fill: #e0e0e0;
+}
